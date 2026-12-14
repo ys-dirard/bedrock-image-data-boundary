@@ -1,0 +1,4 @@
+global | 0 | explicitDeny
+global | 0 | explicitDeny
+jp | 0 | allowed
+jp | 0 | allowed

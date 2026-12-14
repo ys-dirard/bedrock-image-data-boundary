@@ -1,0 +1,23 @@
+{
+ "objects": {
+  "log_file": 18,
+  "data_object": 13
+ },
+ "per": {
+  "B4_img_on": {
+   "logged": 1,
+   "image_in_log": 1,
+   "image_s3_object": 1
+  },
+  "B4b_img_on": {
+   "logged": 10,
+   "image_in_log": 10,
+   "image_s3_object": 10
+  },
+  "B4b_img_off": {
+   "logged": 10,
+   "image_in_log": 10,
+   "image_s3_object": 0
+  }
+ }
+}
